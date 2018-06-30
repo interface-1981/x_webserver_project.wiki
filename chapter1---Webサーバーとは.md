@@ -2,7 +2,7 @@
 HTTPに則り、クライアントソフトウェアのウェブブラウザに対して、HTMLやオブジェクト（画像など）の表示を提供するサービスプログラム及び、
 そのサービスが動作するサーバコンピュータを指す。
 
-### Webサーバーの代表的な実装
+### 代表的なWebサーバー
 * Apache HTTP Server (Apache)
 * Apache Tomcat
 * Internet Information Services (IIS)
