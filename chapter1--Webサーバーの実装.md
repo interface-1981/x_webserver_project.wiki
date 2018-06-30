@@ -10,3 +10,6 @@ batファイルの実行でWebサーバーアプリケーションを起動す�
 * java.net.Socket		
 * java.io.InputStream		
 * java.io.OutputStream		
+
+### ソケットAPIによる通信フロー
+![ソケット通信](https://github.com/interface-1981/x_webserver_project/blob/master/%E8%B3%87%E6%96%99/image/socket_sequence.png)
